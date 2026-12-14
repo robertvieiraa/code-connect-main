@@ -57,7 +57,7 @@ export const ModalComment = ({ isEditing }) => {
         </form>
       </Modal>
       <IconButton onClick={() => modalRef.current.openModal()}>
-        <IconChat fill={isEditing ? 'fill="#000"' : "#888888"} />
+        <IconChat fill={isEditing ? "#000" : "#888888"} />
       </IconButton>
     </>
   );
